@@ -2,7 +2,7 @@
 // 追加するときはこの配列に1行足すだけでOK
 //   slug  : https://daisuqe.github.io/<slug>/ のフォルダ名
 //   name  : 表示名
-//   date  : 公開日 (並び替えに使用)
+//   date  : このページに登録した日 (並び替えと NEW 表示に使用)
 //   desc  : 一言説明 (任意)
 //   color : サムネイルの色 (任意)
 //   thumb : サムネイル画像のパス (任意。例 "thumbs/fude.png")
@@ -10,20 +10,20 @@
 //   label : サムネイル左上のラベル (任意。例 "Special" "Topic")
 //   name_en / desc_en : 日本語以外の環境で表示する英語 (任意。無ければ name / desc)
 window.APPS = [
-  { slug: "ChainPoker",    name: "Chain Poker",   date: "2026-12-01", desc: "ポーカーパズルゲーム", desc_en: "Poker puzzle game", color: "#2f7a4a" },
-  { slug: "TokiShogi",     name: "刻将棋", name_en: "TokiShogi", date: "2026-11-23", desc: "リアルタイム将棋", desc_en: "Real-time shogi", color: "#b5873a" },
-  { slug: "Chime",         name: "Chime",         date: "2026-11-16", desc: "高校RPG", desc_en: "High school RPG", color: "#4a6fa8" },
-  { slug: "EggQuest",      name: "EGG QUEST",     date: "2026-11-11", desc: "RPG風 落ちものゲーム", desc_en: "RPG-style falling-block game", color: "#c9a23a", thumb: "thumbs/egg_quest.png" },
+  { slug: "ChainPoker",    name: "Chain Poker",   date: "2026-12-03", desc: "ポーカーパズルゲーム", desc_en: "Poker puzzle game", color: "#2f7a4a" },
+  { slug: "TokiShogi",     name: "刻将棋", name_en: "TokiShogi", date: "2026-11-28", desc: "リアルタイム将棋", desc_en: "Real-time shogi", color: "#b5873a" },
+  { slug: "Chime",         name: "Chime",         date: "2026-11-22", desc: "高校RPG", desc_en: "High school RPG", color: "#4a6fa8" },
+  { slug: "EggQuest",      name: "EGG QUEST",     date: "2026-11-14", desc: "RPG風 落ちものゲーム", desc_en: "RPG-style falling-block game", color: "#c9a23a", thumb: "thumbs/egg_quest.png" },
   { slug: "ToPixel",       name: "To Pixel",      date: "2026-11-01", desc: "ドット絵風の画像をドット絵に変換", desc_en: "Turn pixel-art-style images into true pixel art", color: "#6a8f3a" },
-  { slug: "Osaka",         name: "Osaka",         date: "2026-10-26", desc: "1024街作りゲーム", desc_en: "1024 city-building game", color: "#d8742a" },
-  { slug: "PartlyRainy",   name: "時々、雨", name_en: "Partly Rainy", date: "2026-10-20", desc: "落ちもの系ゲーム", desc_en: "Falling-block puzzle game", color: "#5a7fa8", thumb: "thumbs/partlyrainy.png" },
-  { slug: "Yokohama",      name: "Yokohama",      date: "2026-10-12", desc: "1024街作りゲーム", desc_en: "1024 city-building game", color: "#2a9fb0", thumb: "thumbs/nodegram/yokohama.png" },
-  { slug: "GRAVITYFOUR",   name: "GRAVITY FOUR",  date: "2026-09-23", desc: "四目並べトーナメント", desc_en: "Connect Four tournament", color: "#1f7a4d" },
-  { slug: "gyakuzan",      name: "gyakuzan",      date: "2026-07-10", desc: "逆算", desc_en: "Reverse calculation",       color: "#3b6fd8" },
-  { slug: "MKYBD",         name: "MKYBD",         date: "2026-06-13", desc: "スマホ用キーボード", desc_en: "Keyboard for smartphones",           color: "#e0663a" },
-  { slug: "nodegram",      name: "nodegram",      date: "2026-08-02", desc: "node プログラミング", desc_en: "Node-based programming",       color: "#8a4fd8", pin: true, label: "Special" },
-  { slug: "okudesu",       name: "okudesu",       date: "2026-05-31", desc: "3Dブロック並べ", desc_en: "3D block stacking",                           color: "#d84f7a" },
-  { slug: "xwordx",        name: "xwordx",        date: "2026-09-29", desc: "対戦型クロスワード", desc_en: "Versus crossword",                           color: "#222222" },
+  { slug: "Osaka",         name: "Osaka",         date: "2026-10-31", desc: "1024街作りゲーム", desc_en: "1024 city-building game", color: "#d8742a" },
+  { slug: "PartlyRainy",   name: "時々、雨", name_en: "Partly Rainy", date: "2026-10-23", desc: "落ちもの系ゲーム", desc_en: "Falling-block puzzle game", color: "#5a7fa8", thumb: "thumbs/partlyrainy.png" },
+  { slug: "Yokohama",      name: "Yokohama",      date: "2026-10-17", desc: "1024街作りゲーム", desc_en: "1024 city-building game", color: "#2a9fb0", thumb: "thumbs/nodegram/yokohama.png" },
+  { slug: "GRAVITYFOUR",   name: "GRAVITY FOUR",  date: "2026-09-26", desc: "四目並べトーナメント", desc_en: "Connect Four tournament", color: "#1f7a4d" },
+  { slug: "gyakuzan",      name: "gyakuzan",      date: "2026-07-11", desc: "逆算", desc_en: "Reverse calculation",       color: "#3b6fd8" },
+  { slug: "MKYBD",         name: "MKYBD",         date: "2026-06-14", desc: "スマホ用キーボード", desc_en: "Keyboard for smartphones",           color: "#e0663a" },
+  { slug: "nodegram",      name: "nodegram",      date: "2026-10-03", desc: "node プログラミング", desc_en: "Node-based programming",       color: "#8a4fd8", pin: true, label: "Special" },
+  { slug: "okudesu",       name: "okudesu",       date: "2026-06-20", desc: "3Dブロック並べ", desc_en: "3D block stacking",                           color: "#d84f7a" },
+  { slug: "xwordx",        name: "xwordx",        date: "2026-10-03", desc: "対戦型クロスワード", desc_en: "Versus crossword",                           color: "#222222" },
 ];
 
 // nodegram で作ったサンプル
