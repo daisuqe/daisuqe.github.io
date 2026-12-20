@@ -24,7 +24,7 @@ window.APPS = [
   { slug: "GRAVITYFOUR",   name: "GRAVITY FOUR",  date: "2026-09-26", desc: "四目並べトーナメント", desc_en: "Connect Four tournament", color: "#1f7a4d" },
   { slug: "gyakuzan",      name: "gyakuzan",      date: "2026-07-11", desc: "逆算", desc_en: "Reverse calculation",       color: "#3b6fd8" },
   { slug: "MKYBD",         name: "MKYBD",         date: "2026-06-14", desc: "スマホ用キーボード", desc_en: "Keyboard for smartphones",           color: "#e0663a" },
-  { slug: "nodegram",      name: "nodegram",      date: "2026-10-03", desc: "node プログラミング", desc_en: "Node-based programming",       color: "#8a4fd8", pin: true, label: "Special" },
+  { slug: "nodegram",      name: "nodegram",      date: "2026-10-03", desc: "node プログラミング", desc_en: "Node-based programming",       color: "#8a4fd8", label: "Special" },
   { slug: "okudesu",       name: "okudesu",       date: "2026-06-20", desc: "3Dブロック並べ", desc_en: "3D block stacking",                           color: "#d84f7a" },
   { slug: "xwordx",        name: "xwordx",        date: "2026-10-03", desc: "対戦型クロスワード", desc_en: "Versus crossword",                           color: "#222222" },
 ];
