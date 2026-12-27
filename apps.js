@@ -10,6 +10,7 @@
 //   label : サムネイル左上のラベル (任意。例 "Special" "Topic")
 //   name_en / desc_en : 日本語以外の環境で表示する英語 (任意。無ければ name / desc)
 window.APPS = [
+  { slug: "HippoAndSumo",  name: "カバと初場所", name_en: "Hippo and SUMO", date: "2026-12-27", desc: "倉庫番的な協力ゲーム", desc_en: "Sokoban-style co-op game", color: "#4f8fa8", thumb: "thumbs/sumo.png" },
   { slug: "IzanagiIzanami", name: "イザナギ イザナミ", name_en: "Izanagi Izanami", date: "2026-12-26", desc: "都道府県創造パズル", desc_en: "Puzzle game creating the prefectures of Japan", color: "#c8553d", thumb: "thumbs/izanagiizanami.png" },
   { slug: "MaisonDeTetra", name: "Maison de Tetra", date: "2026-12-20", desc: "塔の上を目指すパズルゲーム", desc_en: "Puzzle game climbing to the top of a tower", color: "#8a5fb0" },
   { slug: "rightHand",     name: "rightHand",     date: "2026-12-13", desc: "ビートメイカー", desc_en: "Beat maker", color: "#2a9fb0" },
